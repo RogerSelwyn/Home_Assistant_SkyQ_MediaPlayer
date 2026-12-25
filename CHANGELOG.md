@@ -1,5 +1,19 @@
 # Changelog
 
+## v3.0.5 (2026/12/25)
+### 🐛 Fixes
+- [use DeviceInfo instead of deprecated ATTR_* constants](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/fff3958ac092ac4b2655dfeab0c6f74a1d36d694) - @mattrayner
+
+### 📚 Documentation
+- [Update changelog with release notes](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/1ec6105800d0cf28b64339d8a790a57694a54278) - @actions-user
+- [Update CHANGELOG for v3.0.4](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/50fd60814f470c4b2114d42c849e8733debfcdbb) - @RogerSelwyn
+
+### 🔖 Release
+- [Release v3.0.5](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/d5d33c2dc49da23a91a6a856cd2c5806e5ffd1f5) - @RogerSelwyn
+
+
+
+
 ## v3.0.4 (2026/11/16)
 ### 🧰 Maintenance
 - [Remove deprecated CONNECTION_CLASS declaration](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/15f5fbe13b1c52a55edffdc1d00582893c97aa07) - @steve-prentice
