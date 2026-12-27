@@ -1,5 +1,25 @@
 # Changelog
 
+## V3.0.6 (2026/12/27)
+### 🐛 Fixes
+- [use DeviceInfo instead of deprecated ATTR_* constants](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/fff3958ac092ac4b2655dfeab0c6f74a1d36d694) - @mattrayner
+- [use DeviceInfo attribute access instead of deprecated dict subscripting](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/0bc4169a4b7d68af16c2c6a6731f8876b1533299) - @None
+
+### ⬆️ Dependencies
+- [Bump HA core to 2026.12.0](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/0f2706694fe9892fb582832c2193ee8fab021566) - @RogerSelwyn
+
+### 📚 Documentation
+- [Update changelog with release notes](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/1ec6105800d0cf28b64339d8a790a57694a54278) - @actions-user
+- [Update CHANGELOG for v3.0.4](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/50fd60814f470c4b2114d42c849e8733debfcdbb) - @RogerSelwyn
+- [Update changelog with release notes](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/694162334e94833494d8876f5fe64242ec49c22f) - @actions-user
+
+### 🔖 Release
+- [Release v3.0.5](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/d5d33c2dc49da23a91a6a856cd2c5806e5ffd1f5) - @RogerSelwyn
+- [Auto update manifest.json](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/51e47afd9100b6b4bbe0ecfc2f8835b9ae36a44e) - @actions-user
+
+
+
+
 ## v3.0.5 (2026/12/25)
 ### 🐛 Fixes
 - [use DeviceInfo instead of deprecated ATTR_* constants](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer/commit/fff3958ac092ac4b2655dfeab0c6f74a1d36d694) - @mattrayner
