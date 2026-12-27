@@ -5,7 +5,7 @@
 
 # Note
 
-There will minimal ongoing support for this integration since I no longer have any Sky Q devices to develop/test against.
+There will be minimal ongoing support for this integration since I no longer have any Sky Q devices to develop/test against.
 
 # Sky Q component for Home Assistant
 
