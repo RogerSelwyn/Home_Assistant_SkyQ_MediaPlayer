@@ -41,7 +41,7 @@ class SkyQEntity:
                     DOMAIN,
                     self._config.gateway_device_info.serialNumber,
                 )
-                if gateway_identifier not in device_info["identifiers"]:
+                if gateway_identifier not in device_info.identifiers:
                     self._set_via_device(device_info, gateway_identifier)
         return device_info
 
@@ -57,7 +57,7 @@ class SkyQEntity:
         # The main box has its own config entry. Do not guess if it is missing
         # or if more than one SkyQ config entry registers the same identifier.
         if len(gateways) == 1:
-            device_info["via_device_id"] = gateways[0].id
+            device_info.via_device_id = gateways[0].id
 
     async def _async_get_device_info(self, hass):
         """Query the device for device info."""
